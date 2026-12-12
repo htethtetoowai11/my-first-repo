@@ -1,0 +1,93 @@
+# E-commerce Sales Performance Analysis
+
+## Project Overview
+
+This project uses exploratory data analysis (EDA) to investigate e-commerce sales performance, product demand, revenue distribution, and order fulfilment patterns.
+
+The goal is to identify sales trends, understand product and category performance, and evaluate order patterns that can help businesses make more informed decisions about sales strategies, inventory management, and business operations.
+
+## Business Questions
+
+1. Which product categories contribute the most to total sales revenue?
+2. How does sales performance change over time, particularly across different months and days?
+3. Which products generate the highest sales quantity and revenue?
+4. What are the purchasing patterns across different product sizes and categories?
+5. How do order statuses and fulfilment methods differ between Amazon and Merchant?
+6. What is the difference in sales performance between B2B and B2C orders?
+7. Which states generate the highest number of orders?
+8. What is the relationship between product sales quantity and total revenue?
+
+## Dataset
+
+- **Source:** Amazon Sale Report Dataset (Kaggle)
+- **Records:** 128,975 original records; 118,806 records after data cleaning
+- **Original variables:** 24 columns
+- **Time Period:** March–June 2022
+- **Domain:** E-commerce and Retail Business Analytics
+
+## Tools and Skills
+
+- Python
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+- Data Cleaning and Validation
+- Missing Value Handling
+- Duplicate Detection
+- Outlier Detection (IQR Method)
+- Descriptive Statistics
+- Exploratory Data Analysis (EDA)
+- Sales and Revenue Analysis
+- Product Performance Analysis
+- Order and Fulfilment Analysis
+- Business Reporting
+
+## Key Findings
+
+**Overall Sales Performance:** The dataset recorded approximately ₹78.57 million in total revenue from 110,661 unique orders, with 114,111 units sold. The average order value was ₹710.04.
+
+**Category Revenue:** Set contributed approximately 50% of total revenue, followed by Kurta (27%) and Western Dress (14%). Together, these three categories generated around 90% of total revenue.
+
+**Sales Trends:** April recorded the highest monthly order volume, followed by May and June. Daily sales peaked at approximately 1,900 orders in early May before gradually declining toward June.
+
+**Best-Selling Products:** Different sizes of the JNE3797-KR product appeared frequently among the top-selling products. JNE3797-KR-L recorded the highest sales quantity at nearly 650 units.
+
+**Popular Sizes:** Medium (M), Large (L), and Extra Large (XL) were the most popular sizes, while 4XL–6XL and Free Size recorded relatively low sales quantities.
+
+**Order Fulfilment:** Amazon fulfilment recorded a higher shipped proportion (92.65%), while Merchant fulfilment had a higher cancellation rate (13.98%) compared with Amazon (6.86%).
+
+**Customer Sales Pattern:** B2C customers accounted for almost all recorded orders and revenue, while B2B transactions represented only a small proportion.
+
+**Data Quality:** The original dataset contained 128,975 records and several columns with missing values. After data cleaning and removing incomplete and zero-amount records, 118,806 records remained for analysis.
+
+## Business Recommendations
+
+- **Category Management:** Focus on high-performing categories such as Set, Kurta, and Western Dress while reviewing the sales performance of lower-contributing categories.
+- **Inventory Planning:** Prioritize popular sizes such as M, L, and XL to support product availability and reduce potential stock shortages.
+- **Product Strategy:** Monitor top-performing products and identify opportunities to improve the sales performance of less popular products.
+- **Order Fulfilment:** Investigate the higher cancellation rate associated with Merchant fulfilment and identify opportunities to improve order processing and delivery operations.
+- **Sales Monitoring:** Monitor monthly and daily sales trends to support better inventory planning and sales forecasting.
+
+These recommendations are based on exploratory sales patterns. The dataset does not contain sufficient product cost and marketing expense information to evaluate overall business profitability.
+
+## Project Structure
+
+- `notebooks/` — Python EDA, data cleaning, and analysis.
+- `data/` — Original and cleaned datasets.
+- `reports/` — Business-friendly EDA report.
+- `requirements.txt` — Python dependencies.
+
+## Limitations of the Dataset
+
+- **Limited Time Period:** The dataset covers March to June 2022, limiting long-term and seasonal sales analysis.
+- **Missing Data:** Several columns contained missing values, and some records and columns were removed during data cleaning.
+- **Limited Customer Information:** The dataset does not contain detailed customer demographics or purchase histories for deeper customer segmentation.
+- **Limited Profitability Information:** Product costs, profit margins, marketing expenses, and customer acquisition costs are unavailable, limiting the evaluation of overall business profitability.
+
+## Next Steps
+
+- Develop an interactive Power BI dashboard.
+- Explore sales forecasting and demand prediction.
+- Conduct deeper inventory and stock availability analysis.
+- Investigate marketplace pricing differences.
+- Extend the analysis using additional sales and financial datasets.
